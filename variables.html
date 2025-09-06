@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Variables</title>
+  <style>
+    /* Global variable (accessible everywhere) */
+    :root {
+      --main-bg: lightblue;
+      --main-color: darkblue;
+      --padding: 15px;
+    }
+
+    body {
+      background-color: var(--main-bg);
+      color: var(--main-color);
+      padding: var(--padding);
+      font-family: Arial, sans-serif;
+    }
+
+    /* Local variable (only for this selector) */
+    h1 {
+      --heading-color: darkgreen;
+      color: var(--heading-color);
+    }
+
+    p {
+      background: white;
+      padding: var(--padding);
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS Variables!</h1>
+  <p>This paragraph is global variables.</p>
+</body>
+</html>

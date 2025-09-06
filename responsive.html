@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Media Queries</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: #f4f4f4;
+      font-size: 16px;
+    }
+
+    header {
+      background: #2196f3;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+    }
+
+    button {
+      background: #4CAF50;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      margin-top: 10px;
+      font-size: 1rem;
+      border-radius: 5px;
+    }
+
+    .hide-mobile {
+      display: none;
+    }
+
+    @media only screen and (min-width: 600px) {
+      h1 {
+        font-size: 2rem;
+      }
+      .hide-mobile {
+        display: block;
+      }
+    }
+
+    @media only screen and (min-width: 992px) {
+      body {
+        background: #e0f7fa;
+      }
+      h1 {
+        font-size: 2.5rem;
+      }
+    }
+
+    @media only screen and (orientation: landscape) {
+      body {
+        background: lightblue;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Responsive Media Queries</h1>
+    <p>Resize the browser window to see changes</p>
+  </header>
+
+  <main>
+    <p>This layout is designed with a mobile-first approach.</p>
+    <button>Click Me</button>
+    <p class="hide-mobile">'' hidden on small screens but visible on larger ones.</p>
+  </main>
+</body>
+</html>

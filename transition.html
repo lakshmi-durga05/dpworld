@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Animation & Transition</title>
+  <style>
+    .transition-box {
+      width: 100px;
+      height: 100px;
+      background: red;
+      transition: width 2s, background 2s;
+    }
+    .transition-box:hover {
+      width: 200px;
+      background: blue;
+    }
+
+    @keyframes moveBox {
+      0%   { left: 0; background: green; }
+      50%  { left: 200px; background: orange; }
+      100% { left: 0; background: green; }
+    }
+
+    .animation-box {
+      width: 100px;
+      height: 100px;
+      position: relative;
+      background: green;
+      animation: moveBox 4s infinite;
+    }
+  </style>
+</head>
+<body>
+  <h2>CSS Transition</h2>
+  <div class="transition-box"></div>
+
+  <h2>CSS Animation</h2>
+  <div class="animation-box"></div>
+</body>
+</html>

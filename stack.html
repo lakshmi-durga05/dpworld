@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS z-index Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    .container {
+      position: relative;
+      width: 400px;
+      height: 300px;
+      border: 2px solid #333;
+      margin: 20px auto;
+      background: #f0f0f0;
+    }
+
+    .box {
+      position: absolute;
+      width: 150px;
+      height: 150px;
+      padding: 10px;
+      color: white;
+      font-weight: bold;
+      text-align: center;
+      line-height: 150px;
+    }
+
+    .box1 {
+      background: red;
+      top: 40px;
+      left: 40px;
+      z-index: 1;
+    }
+
+    .box2 {
+      background: blue;
+      top: 80px;
+      left: 80px;
+      z-index: 2;
+    }
+
+    .box3 {
+      background: green;
+      top: 120px;
+      left: 120px;
+      z-index: auto;
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS z-index Example</h1>
+  <div class="container">
+    <div class="box box1">z-index: 1</div>
+    <div class="box box2">z-index: 2</div>
+    <div class="box box3">z-index: auto</div>
+  </div>
+</body>
+</html>

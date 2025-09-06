@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Fonts & Text Styling </title>
+  <style>
+    body {
+      font-family: "Arial", sans-serif;
+      font-size: 18px;
+      font-weight: 400;
+      font-style: normal;
+      line-height: 1.8;
+      letter-spacing: 1px;
+      word-spacing: 5px;
+      color: #333333;
+      direction: ltr;
+      margin: 40px;
+    }
+
+    h1 {
+      text-align: center;
+      text-transform: uppercase;
+      text-decoration: underline;
+      text-decoration-color: red;
+      text-decoration-style: wavy;
+      text-shadow: 2px 2px 4px gray;
+    }
+
+    p {
+      text-indent: 40px;
+      text-align: justify;
+      text-justify: inter-word;
+      width: 500px;
+      border: 1px solid #ccc;
+      padding: 10px;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+
+    .last-line {
+      width: 500px;
+      text-align: justify;
+      text-align-last: right;
+      border: 1px dashed #666;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>CSS Fonts and Text Styling</h1>
+
+  <p>
+    This paragraph demonstrates different CSS font and text properties in action. 
+    Notice the justified alignment, first-line indentation, letter spacing, word spacing, and the text overflow effect.
+  </p>
+
+  <div class="last-line">
+    This is an example to show how the last line of text is aligned differently using the text-align-last property.
+  </div>
+
+</body>
+</html>

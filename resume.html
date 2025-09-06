@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Generator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: #f4f4f4;
+      color: #333;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 3px 3px 8px rgba(0,0,0,0.2);
+    }
+
+    h1, h2 {
+      text-align: center;
+      color: #2196f3;
+    }
+
+    form {
+      display: grid;
+      gap: 15px;
+    }
+
+    label {
+      font-weight: bold;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 8px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    .btn {
+      background: #2196f3;
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      width: 100%;
+    }
+
+    .btn:hover {
+      background: #1976d2;
+    }
+
+    /* Resume preview (for print) */
+    .resume-preview {
+      margin-top: 30px;
+      padding: 20px;
+      border: 2px solid #2196f3;
+      border-radius: 8px;
+      background: #fafafa;
+    }
+
+    .resume-preview h2 {
+      border-bottom: 2px solid #2196f3;
+      padding-bottom: 5px;
+      margin-bottom: 10px;
+    }
+
+    @media print {
+      form { display: none; } /* Hide form when printing */
+      .resume-preview { border: none; box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Resume Generator</h1>
+    <form>
+      <label>Full Name:</label>
+      <input type="text" placeholder="Enter your name">
+
+      <label>Email:</label>
+      <input type="email" placeholder="Enter your email">
+
+      <label>Phone:</label>
+      <input type="text" placeholder="Enter your phone number">
+
+      <label>Location:</label>
+      <input type="text" placeholder="Enter your city, country">
+
+      <label>Profile Summary:</label>
+      <textarea rows="4" placeholder="Write a short profile summary"></textarea>
+
+      <label>Skills:</label>
+      <textarea rows="3" placeholder="List your skills (comma separated)"></textarea>
+
+      <label>Education:</label>
+      <textarea rows="3" placeholder="Enter education details"></textarea>
+
+      <label>Experience:</label>
+      <textarea rows="3" placeholder="Enter work experience"></textarea>
+
+      <label>Projects:</label>
+      <textarea rows="3" placeholder="Enter project details"></textarea>
+
+      <button type="button" class="btn" onclick="window.print()">Generate & Print Resume</button>
+    </form>
+
+    <div class="resume-preview">
+      <h2>Resume Preview</h2>
+      <p><b>Fill the above form and click "Generate & Print Resume".</b></p>
+      <p>🔹 Your resume will be styled and ready for printing.</p>
+    </div>
+  </div>
+</body>
+</html>

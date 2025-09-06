@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Selectors</title>
+  <style>
+    /* Element Selector */
+    h1 {
+      color: blue;
+    }
+
+    /* ID Selector */
+    #unique {
+      background-color: lightgray;
+      padding: 5px;
+    }
+
+    /* Class Selector */
+    .highlight {
+      color: green;
+    }
+
+    /* Universal Selector */
+    * {
+      font-family: Arial, sans-serif;
+    }
+
+    /* Grouping Selector */
+    h2, p {
+      text-align: center;
+    }
+
+    /* Attribute Selectors */
+    a[target] {
+      color: red;
+    }
+    input[type="text"] {
+      border: 2px solid black;
+    }
+
+    /* Pseudo-classes */
+    a:link { color: blue; }
+    a:visited { color: purple; }
+    a:hover { color: orange; }
+    a:active { color: red; }
+    input:focus { background-color: lightyellow; }
+    p:first-child { font-weight: bold; }
+    p:last-child { font-style: italic; }
+    input:disabled { background-color: #eee; }
+    input:enabled { border-color: green; }
+
+    /* Pseudo-elements */
+    p::first-line { color: darkblue; }
+    p::first-letter { font-size: 24px; color: red; }
+    p::before { content: "→ "; color: gray; }
+    p::after { content: " ✔"; color: green; }
+    ::selection { background: yellow; }
+    ::placeholder { color: gray; font-style: italic; }
+  </style>
+</head>
+<body>
+  <h1>CSS Selectors Demo</h1>
+
+  <h2 id="unique">This is a unique heading</h2>
+  <p class="highlight">This paragraph has a class selector applied.</p>
+  <p>This is another paragraph to test pseudo-elements and pseudo-classes.</p>
+
+  <a href="https://example.com" target="_blank">Example</a><br>
+  <a href="https://www.wikipedia.org/">Wikipedia</a>
+
+  <form>
+    <input type="text" placeholder="Enter your name"><br>
+    <input type="text" value="Disabled input" disabled><br>
+    <input type="checkbox" checked><label>Check me</label>
+  </form>
+</body>
+</html>

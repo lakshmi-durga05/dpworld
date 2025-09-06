@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Forms and Validation</title>
+</head>
+<body>
+  <h2>Registration Form</h2>
+  <form>
+    <label>Full Name:</label><br>
+    <input type="text" name="fullname" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <label>Phone (10 digits):</label><br>
+    <input type="text" name="phone" pattern="\d{10}" 
+           title="Enter a 10-digit phone number" required><br><br>
+
+    <label>Age (18–60):</label><br>
+    <input type="number" name="age" min="18" max="60" required><br><br>
+
+    <label>Password (min 6 characters):</label><br>
+    <input type="password" name="password" pattern=".{6,}" 
+           title="Password must be at least 6 characters" required><br><br>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>

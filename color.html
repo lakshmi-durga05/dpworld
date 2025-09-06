@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Colors and Gradients</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    h2 {
+      margin-top: 30px;
+    }
+
+    .color-box {
+      width: 200px;
+      height: 100px;
+      margin: 10px 0;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    /* Color Models */
+    .rgb   { background-color: rgb(255, 0, 0); }         /* Red */
+    .rgba  { background-color: rgba(255, 0, 0, 0.5); color: black; } /* Semi-transparent Red */
+    .hex   { background-color: #0000ff; }                /* Blue */
+    .hex3  { background-color: #0f0; color: black; }     /* Green */
+    .hsl   { background-color: hsl(240, 100%, 50%); }    /* Blue */
+    .hsla  { background-color: hsla(120, 100%, 25%, 0.5); } /* Semi-transparent Green */
+
+    /* Gradients */
+    .linear {
+      background-image: linear-gradient(to right, red, yellow);
+    }
+    .radial {
+      background-image: radial-gradient(circle, red, yellow, green);
+    }
+    .conic {
+      background-image: conic-gradient(red, yellow, green, blue);
+      border-radius: 50%;
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS Color Models and Gradients</h1>
+
+  <h2>Color Models</h2>
+  <div class="color-box rgb">RGB</div>
+  <div class="color-box rgba">RGBA</div>
+  <div class="color-box hex">HEX</div>
+  <div class="color-box hex3">3-Digit HEX</div>
+  <div class="color-box hsl">HSL</div>
+  <div class="color-box hsla">HSLA</div>
+
+  <h2>Gradients</h2>
+  <div class="color-box linear">Linear Gradient</div>
+  <div class="color-box radial">Radial Gradient</div>
+  <div class="color-box conic">Conic Gradient</div>
+
+</body>
+</html>
